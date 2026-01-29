@@ -1,0 +1,913 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa;
+    min-height: 100vh;
+}
+
+/* Hero Section */
+.hero-section {
+    width: 100%;
+    height: 600px;
+    background-color: #E2E2E2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+}
+
+.frame-container {
+    max-width: 1280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+
+.content {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #666666;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.demo-button {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.demo-button:hover {
+    background-color: #333333;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.demo-button:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Specifications Section */
+.specs-section {
+    width: 100%;
+    background: linear-gradient(135deg, #f5f5f5 0%, #ffffff 100%);
+    padding: 0 60px 60px 60px;
+}
+
+.specs-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.specs-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 60px;
+}
+
+.specs-intro p {
+    font-size: 16px;
+    color: #555555;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.drone-diagram {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    position: relative;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    padding: 40px 0;
+}
+
+.drone-image {
+    max-width: 100%;
+    width: 95%;
+    height: auto;
+    min-height: 500px;
+    object-fit: cover;
+}
+
+.versions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-top: 60px;
+}
+
+.version-card {
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.version-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-4px);
+}
+
+.version-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.specs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.spec-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 12px;
+}
+
+.spec-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 8px;
+    background: #f0f0f0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.spec-label {
+    font-size: 13px;
+    color: #666666;
+    font-weight: 500;
+}
+
+/* Core Capabilities Section */
+.capabilities-section {
+    width: 100%;
+    background-color: #17171C;
+    color: #ffffff;
+    padding: 60px 60px 60px 60px;
+}
+
+.capabilities-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.capabilities-title {
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 60px;
+    color: #ffffff;
+}
+
+.capabilities-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+}
+
+.capabilities-left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.capabilities-right {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.capability-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.capability-icon {
+    width: 46px;
+    height: 46px;
+    border: 1px solid #F6F6F6;
+    border-radius: 48px;
+    background-color: #FFFFFF33;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    padding: 10px;
+}
+
+.capability-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.capability-content h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.capability-content p {
+    font-size: 14px;
+    color: #cccccc;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.drone-center-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.drone-center-image img {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 0 20px rgba(147, 197, 253, 0.3));
+}
+
+/* ================= FEATURE SPOTLIGHTS SECTION ================= */
+
+.feature-spotlights-section {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 60px 60px 60px;
+}
+
+.feature-spotlights-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* ================= TITLE & SUBTITLE ================= */
+
+.feature-spotlights-title {
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 16px;
+    color: #1a1a1a;
+}
+
+.feature-spotlights-subtitle {
+    font-size: 14px;
+    color: #46454A;
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    line-height: 1.6;
+}
+
+/* ================= CAROUSEL ARROWS ================= */
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 28px;
+    font-weight: 300;
+    color: #1a1a1a;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.carousel-arrow:hover {
+    color: #666666;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.arrow-left {
+    left: 20px;
+}
+
+.arrow-right {
+    right: 20px;
+}
+
+/* ================= CAROUSEL WRAPPER ================= */
+
+.features-carousel {
+    position: relative;
+    width: 1216px;
+    height: 429px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/* ================= FEATURE CARD BASE ================= */
+
+.feature-card {
+    position: absolute;
+    width: 549.82px;
+    height: 429px;
+    border-radius: 13.55px;
+    transition: transform 0.4s ease;
+}
+
+/* ================= FEATURE 1 (DARK) ================= */
+
+.feature-card.dark-feature {
+    left: 0;
+    top: 0;
+    background-color: #17171C;
+    z-index: 2;
+    overflow: visible;
+}
+
+/* Radial glow */
+.feature-card.dark-feature::before {
+    content: "";
+    position: absolute;
+    top: -150px;
+    left: -200px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(
+        circle,
+        rgba(147, 197, 253, 0.25) 0%,
+        rgba(147, 197, 253, 0) 70%
+    );
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ================= FEATURE 2 (LIGHT) ================= */
+
+.feature-card.light-feature {
+    left: 666px;
+    top: 25px;
+    width: 487px;
+    height: 380px;
+    background-color: #F0F2F6;
+    border-radius: 12px;
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* ================= FEATURE IMAGE ================= */
+
+.feature-image {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.feature-card.dark-feature .feature-image img {
+    position: absolute;
+    width: 471px;
+    height: 317px;
+    top: -51px;
+    left: -122px;
+}
+
+.feature-card.light-feature .feature-image img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ================= FEATURE CONTENT ================= */
+
+.feature-content {
+    position: absolute;
+    bottom: 40px;
+    left: 47px;
+    width: 454.98px;
+    z-index: 2;
+}
+
+.feature-card.light-feature .feature-content {
+    width: 403px;
+    bottom: 32px;
+    left: 42px;
+}
+
+/* ================= TEXT STYLES ================= */
+
+.feature-content h3 {
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 400;
+    font-size: 27.1px;
+    line-height: 117%;
+    margin-bottom: 13.55px;
+}
+
+.feature-card.dark-feature h3 {
+    color: #F6F6F6;
+}
+
+.feature-card.light-feature h3 {
+    color: #17171C;
+    font-size: 24px;
+}
+
+.feature-content p {
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+    font-size: 15.81px;
+    line-height: 117%;
+}
+
+.feature-card.dark-feature p {
+    color: #F6F6F6;
+}
+
+.feature-card.light-feature p {
+    color: #46454A;
+    font-size: 14px;
+}
+/* Text Container Section */ .text-container {
+     position: relative; 
+     margin: 60px auto; 
+     transform: rotate(0deg); 
+     width: 468px; 
+     height: 37px; 
+     opacity: 1; 
+     color: #1a1a1a;
+      font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+       font-weight: 500;
+        font-size: 32px;
+         line-height: 1.17;
+          letter-spacing: 0em;
+           text-align: center;
+            display: flex; 
+            align-items: center;
+             justify-content: center;
+              border-radius: 6px; }
+               /* Paragraph Container Section */
+                .paragraph-container { 
+                    position: relative;
+                     margin: 24px auto;
+                      width: 749px;
+                       min-height: 48px;
+                        padding: 16px; 
+                        opacity: 1; 
+                        border-radius: 6px;
+                         color: #1a1a1a;
+                          font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+                           font-weight: 300; 
+                           font-size: 14px;
+                            line-height: 1.17;
+                             letter-spacing: 0%; 
+                             text-align: center; 
+                             display: flex;
+                              align-items: center; 
+                              justify-content: center;
+                             }
+
+/* Drone Components Image Section */
+.drone-components-image {
+    position: relative;
+    margin: 40px auto;
+    width: 616px;
+    height: 462px;
+    object-fit: contain;
+    opacity: 1;
+    background: #E5E7EB;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Frame 12056 Section */
+.frame-12056 {
+    position: relative;
+    width: 100%;
+    max-width: 1279px;
+    min-height: 746px;
+    height: auto;
+    margin: 0 auto;
+    padding-top: 60px;
+    padding-bottom: 40px;
+    opacity: 1;
+    background:
+        linear-gradient(0deg, transparent 24%, rgba(174, 174, 174, 0.6) 25%, rgba(174, 174, 174, 0.6) 26%, transparent 27%, transparent 74%, rgba(174, 174, 174, 0.6) 75%, rgba(174, 174, 174, 0.6) 76%, transparent 77%, transparent),
+        linear-gradient(90deg, transparent 24%, rgba(174, 174, 174, 0.6) 25%, rgba(174, 174, 174, 0.6) 26%, transparent 27%, transparent 74%, rgba(174, 174, 174, 0.6) 75%, rgba(174, 174, 174, 0.6) 76%, transparent 77%, transparent);
+    background-size: 40px 40px;
+    background-color: #EAEAEA99;
+}
+
+/* Dimensions & Physical Specifications Title */
+.dimensions-title {
+    position: relative;
+    width: 539px;
+    height: 37px;
+    margin: 24px auto 0 auto;
+    opacity: 1;
+    border-radius: 6px;
+    color: #1a1a1a;
+    font-family: 'Satoshi Variable', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1.17;
+    letter-spacing: 0%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Dimension Container */
+.dimension-container {
+    position: relative;
+    margin: 4px auto 40px auto;
+    width: 1152px;
+    height: auto;
+    min-height: 633px;
+    opacity: 1;
+    transform: rotate(0deg);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Dimension Image */
+.dimension-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.dimension-label {
+    position: absolute;
+    font-family: 'Satoshi', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #46454A;
+    background: #EAEAEA99;
+    padding: 2px 8px;
+    border-radius: 4px;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+/* Unfolded Positions */
+.unfolded-w1 { top: 49.5%; left: 34%; }
+.unfolded-w2 { top: 49.5%; left: 64.5%; }
+.unfolded-h { top: 32%; left: 79.5%; }
+
+/* Folded Positions */
+.folded-w1 { top: 91%; left: 33%; }
+.folded-w2 { top: 91%; left: 63%; }
+.folded-h { top: 74%; left: 79.5%; }
+
+/* Frame 12059: Master Container and Technical Specifications */
+:root {
+    --Primary-BG: #17171C;
+    --Secondary-BG: #1F1F26;
+    --Header-Text-BG: #F6F6F6;
+    --Border-Color: #46454A;
+    --Inner-Border: #2D2D35;
+    --Label-BG: #17171C;
+    --Text-Main: #FFFFFF;
+    --Text-Dim: #A1A1AA;
+}
+
+/* Master Container */
+.master-container {
+    width: 1280px;
+    background: var(--Primary-BG);
+    font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--Text-Main);
+    padding: 44px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    margin: 60px auto;
+}
+
+/* Header Title */
+.main-title {
+    width: 481px;
+    height: 37px;
+    color: var(--Text-Main);
+    font-family: 'Satoshi', sans-serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 117%;
+    text-align: center;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+/* Navigation Bar */
+.nav-bar {
+    width: 1270px;
+    height: 26px;
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.nav-item {
+    color: var(--Text-Dim);
+    font-size: 16px;
+    text-decoration: none;
+    padding-bottom: 4px;
+}
+
+.nav-item.active {
+    color: var(--Text-Main);
+    border-bottom: 2px solid var(--Text-Main);
+}
+
+/* Content Wrapper */
+.content-wrapper {
+    width: 1152px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Shared Card Styles */
+.card {
+    background: var(--Secondary-BG);
+    border: 1px solid var(--Border-Color);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.card-header {
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 500;
+    border-bottom: 1px solid var(--Border-Color);
+}
+
+/* Layout Helpers */
+.split-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 332px 1fr;
+}
+
+.side-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    color: var(--Text-Dim);
+    border-right: 1px solid var(--Border-Color);
+}
+
+/* Table Styles */
+.master-container table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.master-container td {
+    padding: 12px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid var(--Border-Color);
+}
+
+.master-container.tr:last-child td,
+.master-container tr:last-child td {
+    border-bottom: none;
+}
+
+.master-container .label {
+    background: var(--Label-BG);
+    color: var(--Text-Dim);
+    width: 50%;
+    border-right: 1px solid var(--Border-Color);
+}
+
+.master-container .value {
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .hero-section {
+        height: auto;
+        min-height: 600px;
+        padding: 40px 20px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .specs-section {
+        padding: 60px 40px;
+    }
+
+    .capabilities-layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .drone-center-image {
+        order: -1;
+        margin-bottom: 20px;
+    }
+
+    .features-carousel {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        border-right: none;
+        border-bottom: 1px solid #e8e8e8;
+    }
+
+    .feature-card:last-child {
+        border-bottom: none;
+    }
+
+    .feature-card.dark-feature .feature-image {
+        height: 200px;
+    }
+
+    .feature-card.light-feature .feature-image {
+        height: 200px;
+    }
+}
+
+@media (max-width: 640px) {
+    .hero-section {
+        height: auto;
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .demo-button {
+        padding: 12px 24px;
+        font-size: 14px;
+    }
+
+    .specs-section {
+        padding: 40px 20px;
+    }
+
+    .versions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .specs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .capabilities-section {
+        padding: 40px 20px;
+    }
+
+    .capabilities-title {
+        font-size: 24px;
+        margin-bottom: 40px;
+    }
+
+    .capabilities-layout {
+        gap: 20px;
+    }
+
+    .capability-item {
+        gap: 12px;
+    }
+
+    .capability-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .capability-content h3 {
+        font-size: 14px;
+    }
+
+    .capability-content p {
+        font-size: 12px;
+    }
+
+    .feature-spotlights-section {
+        padding: 40px 20px;
+    }
+
+    .feature-spotlights-title {
+        font-size: 24px;
+        margin-bottom: 12px;
+    }
+
+    .feature-spotlights-subtitle {
+        font-size: 12px;
+        margin-bottom: 40px;
+    }
+
+    .features-carousel {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card.dark-feature .feature-image {
+        height: 250px;
+    }
+
+    .feature-card.light-feature .feature-image {
+        height: 150px;
+    }
+
+    .feature-content {
+        padding: 16px;
+    }
+
+    .feature-card.dark-feature .feature-content {
+        padding: 20px 16px;
+    }
+
+    .feature-content h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .feature-content p {
+        font-size: 12px;
+    }
+}
